@@ -1,0 +1,171 @@
+pool,scenario,policy,n,mean_score,solver_usd,router_usd
+binary,same spend,Ridge lottery,3181,0.441902,10.707844,0.0
+binary,same spend,Jev lottery,3181,0.594695,108.266411,0.0
+binary,all,Ridge,3181,0.439956,10.707844,0.0
+binary,all,Jev,3181,0.580792,108.097937,0.16847355
+binary,all,cheapest,3181,0.431468,4.046116,0.0
+binary,all,strongest,3181,0.603112,113.640532,0.0
+binary,all,oracle,3181,0.651053,37.678204,0.0
+binary,all,random expectation,3181,0.51729,58.843324,0.0
+binary,test,Ridge,2816,0.448331,8.469039,0.0
+binary,test,Jev,2816,0.566584,75.513492,0.14982895
+binary,test,cheapest,2816,0.438743,2.035766,0.0
+binary,test,strongest,2816,0.586825,78.66145,0.0
+binary,test,oracle,2816,0.638849,22.390348,0.0
+binary,test,random expectation,2816,0.512784,40.348608,0.0
+binary,ood,Ridge,365,0.375342,2.238805,0.0
+binary,ood,Jev,365,0.690411,32.584446,0.0186446
+binary,ood,cheapest,365,0.375342,2.01035,0.0
+binary,ood,strongest,365,0.728767,34.979083,0.0
+binary,ood,oracle,365,0.745205,15.287856,0.0
+binary,ood,random expectation,365,0.552055,18.494716,0.0
+binary,aime,Ridge,11,0.363636,0.030472,0.0
+binary,aime,Jev,11,0.909091,0.736354,0.0005565
+binary,aime,cheapest,11,0.363636,0.030472,0.0
+binary,aime,strongest,11,0.909091,0.736354,0.0
+binary,aime,oracle,11,0.909091,0.377364,0.0
+binary,aime,random expectation,11,0.636364,0.383413,0.0
+binary,arenahard,Ridge,192,0.632812,0.763513,0.0
+binary,arenahard,Jev,192,0.690104,6.504843,0.01076754
+binary,arenahard,cheapest,192,0.617188,0.178123,0.0
+binary,arenahard,strongest,192,0.695312,6.580975,0.0
+binary,arenahard,oracle,192,0.828125,2.540177,0.0
+binary,arenahard,random expectation,192,0.65625,3.379549,0.0
+binary,gpqa,Ridge,198,0.59596,0.405938,0.0
+binary,gpqa,Jev,198,0.848485,7.940917,0.01017425
+binary,gpqa,cheapest,198,0.59596,0.177483,0.0
+binary,gpqa,strongest,198,0.848485,7.940917,0.0
+binary,gpqa,oracle,198,0.878788,2.507941,0.0
+binary,gpqa,random expectation,198,0.722222,4.0592,0.0
+binary,hle,Ridge,383,0.05483,3.159352,0.0
+binary,hle,Jev,383,0.281984,31.288888,0.02176574
+binary,hle,cheapest,383,0.031332,0.350377,0.0
+binary,hle,strongest,383,0.284595,31.349602,0.0
+binary,hle,oracle,383,0.292428,9.85345,0.0
+binary,hle,random expectation,383,0.157963,15.84999,0.0
+binary,livecodebench,Ridge,214,0.761682,1.947464,0.0
+binary,livecodebench,Jev,214,0.878505,8.649253,0.01412897
+binary,livecodebench,cheapest,214,0.733645,0.282002,0.0
+binary,livecodebench,strongest,214,0.878505,8.667517,0.0
+binary,livecodebench,oracle,214,0.911215,3.338128,0.0
+binary,livecodebench,random expectation,214,0.806075,4.47476,0.0
+binary,livemathbench,Ridge,28,0.607143,0.126343,0.0
+binary,livemathbench,Jev,28,0.785714,1.319182,0.00139612
+binary,livemathbench,cheapest,28,0.535714,0.039678,0.0
+binary,livemathbench,strongest,28,0.785714,1.319182,0.0
+binary,livemathbench,oracle,28,0.785714,0.462912,0.0
+binary,livemathbench,random expectation,28,0.660714,0.67943,0.0
+binary,mmlupro,Ridge,739,0.799729,0.929424,0.0
+binary,mmlupro,Jev,739,0.875507,8.828599,0.03624356
+binary,mmlupro,cheapest,739,0.792963,0.432517,0.0
+binary,mmlupro,strongest,739,0.878214,8.973848,0.0
+binary,mmlupro,oracle,739,0.902571,1.998568,0.0
+binary,mmlupro,random expectation,739,0.835589,4.703182,0.0
+binary,simpleqa,Ridge,1129,0.277236,0.227078,0.0
+binary,simpleqa,Jev,1129,0.418955,12.010083,0.05343072
+binary,simpleqa,cheapest,1129,0.275465,0.123766,0.0
+binary,simpleqa,strongest,1129,0.465899,14.857683,0.0
+binary,simpleqa,oracle,1129,0.528787,3.000491,0.0
+binary,simpleqa,random expectation,1129,0.370682,7.490724,0.0
+binary,swe-bench,Ridge,120,0.266667,1.285393,0.0
+binary,swe-bench,Jev,120,0.125,6.176289,0.01153979
+binary,swe-bench,cheapest,120,0.266667,0.598832,0.0
+binary,swe-bench,strongest,120,0.125,6.176289,0.0
+binary,swe-bench,oracle,120,0.308333,0.819258,0.0
+binary,swe-bench,random expectation,120,0.195833,3.38756,0.0
+binary,tau2,Ridge,167,0.113772,1.832867,0.0
+binary,tau2,Jev,167,0.502994,24.643528,0.00847035
+binary,tau2,cheapest,167,0.113772,1.832867,0.0
+binary,tau2,strongest,167,0.586826,27.038165,0.0
+binary,tau2,oracle,167,0.586826,12.779915,0.0
+binary,tau2,random expectation,167,0.350299,14.435516,0.0
+multi,same spend,Ridge lottery,3181,0.440472,12.818961,0.0
+multi,same spend,Jev lottery,3181,0.531725,101.735679,0.0
+multi,all,Ridge,3181,0.444357,12.818961,0.0
+multi,all,Jev,3181,0.556114,101.567205,0.16847355
+multi,all,cheapest,3181,0.431468,4.046116,0.0
+multi,all,strongest,3181,0.621974,189.673001,0.0
+multi,all,oracle,3181,0.761867,38.655669,0.0
+multi,all,random expectation,3181,0.50613,81.738948,0.0
+multi,test,Ridge,2816,0.451527,10.636083,0.0
+multi,test,Jev,2816,0.542259,70.364916,0.14982895
+multi,test,cheapest,2816,0.438743,2.035766,0.0
+multi,test,strongest,2816,0.614879,153.909348,0.0
+multi,test,oracle,2816,0.747692,24.963308,0.0
+multi,test,random expectation,2816,0.496449,56.583622,0.0
+multi,ood,Ridge,365,0.389041,2.182878,0.0
+multi,ood,Jev,365,0.663014,31.202289,0.0186446
+multi,ood,cheapest,365,0.375342,2.01035,0.0
+multi,ood,strongest,365,0.676712,35.763653,0.0
+multi,ood,oracle,365,0.871233,13.692361,0.0
+multi,ood,random expectation,365,0.580822,25.155326,0.0
+multi,aime,Ridge,11,0.363636,0.030472,0.0
+multi,aime,Jev,11,0.909091,0.736354,0.0005565
+multi,aime,cheapest,11,0.363636,0.030472,0.0
+multi,aime,strongest,11,0.818182,1.735199,0.0
+multi,aime,oracle,11,0.909091,0.284633,0.0
+multi,aime,random expectation,11,0.563636,0.656477,0.0
+multi,arenahard,Ridge,192,0.606771,0.506485,0.0
+multi,arenahard,Jev,192,0.6875,6.479014,0.01076754
+multi,arenahard,cheapest,192,0.617188,0.178123,0.0
+multi,arenahard,strongest,192,0.768229,8.031351,0.0
+multi,arenahard,oracle,192,0.924479,1.911835,0.0
+multi,arenahard,random expectation,192,0.632292,3.825979,0.0
+multi,gpqa,Ridge,198,0.616162,0.346723,0.0
+multi,gpqa,Jev,198,0.848485,7.940917,0.01017425
+multi,gpqa,cheapest,198,0.59596,0.177483,0.0
+multi,gpqa,strongest,198,0.848485,16.594828,0.0
+multi,gpqa,oracle,198,0.949495,2.708459,0.0
+multi,gpqa,random expectation,198,0.728283,6.002404,0.0
+multi,hle,Ridge,383,0.046997,4.564317,0.0
+multi,hle,Jev,383,0.279373,31.057256,0.02176574
+multi,hle,cheapest,383,0.031332,0.350377,0.0
+multi,hle,strongest,383,0.198433,50.313206,0.0
+multi,hle,oracle,383,0.420366,12.332586,0.0
+multi,hle,random expectation,383,0.129504,19.905727,0.0
+multi,livecodebench,Ridge,214,0.719626,1.461696,0.0
+multi,livecodebench,Jev,214,0.878505,8.634994,0.01412897
+multi,livecodebench,cheapest,214,0.733645,0.282002,0.0
+multi,livecodebench,strongest,214,0.88785,32.182573,0.0
+multi,livecodebench,oracle,214,0.939252,2.957847,0.0
+multi,livecodebench,random expectation,214,0.753271,8.994762,0.0
+multi,livemathbench,Ridge,28,0.607143,0.241646,0.0
+multi,livemathbench,Jev,28,0.785714,1.319182,0.00139612
+multi,livemathbench,cheapest,28,0.535714,0.039678,0.0
+multi,livemathbench,strongest,28,0.571429,2.875583,0.0
+multi,livemathbench,oracle,28,0.785714,0.180224,0.0
+multi,livemathbench,random expectation,28,0.657143,1.009113,0.0
+multi,mmlupro,Ridge,739,0.798376,0.703842,0.0
+multi,mmlupro,Jev,739,0.874154,8.84121,0.03624356
+multi,mmlupro,cheapest,739,0.792963,0.432517,0.0
+multi,mmlupro,strongest,739,0.867388,28.68606,0.0
+multi,mmlupro,oracle,739,0.928281,1.537772,0.0
+multi,mmlupro,random expectation,739,0.83843,9.375326,0.0
+multi,simpleqa,Ridge,1129,0.301151,0.285553,0.0
+multi,simpleqa,Jev,1129,0.360496,7.120617,0.05343072
+multi,simpleqa,cheapest,1129,0.275465,0.123766,0.0
+multi,simpleqa,strongest,1129,0.541187,10.69715,0.0
+multi,simpleqa,oracle,1129,0.691763,2.88816,0.0
+multi,simpleqa,random expectation,1129,0.346678,5.542771,0.0
+multi,swe-bench,Ridge,120,0.266667,2.842071,0.0
+multi,swe-bench,Jev,120,0.125,6.176289,0.01153979
+multi,swe-bench,cheapest,120,0.266667,0.598832,0.0
+multi,swe-bench,strongest,120,0.341667,19.388227,0.0
+multi,swe-bench,oracle,120,0.558333,2.870253,0.0
+multi,swe-bench,random expectation,120,0.251667,7.273468,0.0
+multi,tau2,Ridge,167,0.11976,1.836154,0.0
+multi,tau2,Jev,167,0.443114,23.261371,0.00847035
+multi,tau2,cheapest,167,0.113772,1.832867,0.0
+multi,tau2,strongest,167,0.473054,19.168825,0.0
+multi,tau2,oracle,167,0.778443,10.983902,0.0
+multi,tau2,random expectation,167,0.405988,19.152922,0.0
+multi,offline deepseek-v3-0324,Ridge,3181,0.51226,77.852951,0.0
+multi,offline deepseek-v3-0324,Jev,3181,0.605784,113.690797,0.16847355
+multi,offline gpt-5,Ridge,3181,0.439327,9.938898,0.0
+multi,offline gpt-5,Jev,3181,0.440742,15.745109,0.16847355
+multi,offline gemini-2.5-flash,Ridge,3181,0.453002,17.733226,0.0
+multi,offline gemini-2.5-flash,Jev,3181,0.556114,101.567205,0.16847355
+multi,offline gemini-2.5-pro,Ridge,3181,0.442314,9.617208,0.0
+multi,offline gemini-2.5-pro,Jev,3181,0.554543,101.430475,0.16847355
+multi,offline claude-sonnet-4,Ridge,3181,0.443886,12.70378,0.0
+multi,offline claude-sonnet-4,Jev,3181,0.555957,101.011222,0.16847355

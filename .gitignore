@@ -1,0 +1,8 @@
+**/target/
+__pycache__/
+*.pyc
+.venv/
+work/
+.env*
+.DS_Store
+.ruff_cache/
